@@ -45,7 +45,7 @@ dependencies = [
     "bcrypt==5.0.0",
     "boto3==1.43.124",
     "mistralai==3.7.0",
-    "pypdf==6.21.4",
+    "pypdf==7.2.0",
     "redis==8.1.0",
     "celery==5.7.0",
     "jsonschema==4.26.0",
